@@ -12,7 +12,7 @@ Manage your complete social media workflow directly within Claude Code, ChatGPT,
 - **Direct Image & Video Uploads**: Attach generated artwork or assets via Base64 data URI (`upload_media` or inline `mediaData`) or public URLs (`import_media` or inline `mediaUrls`).
 - **Channel Management**: Inspect connected social accounts (`list_channels`), follower metrics, and posting permissions.
 - **Analytics & Reporting**: Query engagement statistics, impressions, clicks, and top-performing posts (`get_analytics`).
-- **AI Content Studio**: Generate platform-tailored copy, hashtags, and social imagery aligned with your brand voice.
+- **AI Content Studio**: Generate platform-tailored copy and hashtags in your brand voice. `generate_image` places an on-brand image directly inside a draft post (`postId`); it never returns a separate image file or link.
 - **Workflow Studio Integration**: Propose automated social campaigns and recurring posting schedules.
 
 ---

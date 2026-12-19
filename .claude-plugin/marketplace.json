@@ -10,7 +10,7 @@
     {
       "name": "socialhive-social-publishing",
       "description": "Draft, schedule, automate, and publish content across LinkedIn, X, YouTube, Instagram, Facebook, TikTok, and Pinterest. Inspect analytics and generate on-brand copy.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "SocialHive"
       },
